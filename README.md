@@ -4,8 +4,8 @@
 
 | Name          | Role                 | Github   | Email                      |
 | ------------- | -------------------- | -------- | -------------------------- |
-| [Allen Clark] | Full Stack Developer | [1llen]  | [allenwangclark@gmail.com] |
-| [Your Name]   | Full Stack Developer | [github] | [email]                    |
+| Allen Clark | Full Stack Developer | 1llen  | allenwangclark@gmail.com |
+| Kanwar Preet Kaur | Full Stack Developer | kanwar1413 | kanwarpreetkaur1413@gmail.com                   |
 | [Your Name]   | Full Stack Developer | [github] | [email]                    |
 
 ## Project Description
