@@ -1,4 +1,4 @@
-# Group 26:Smart Recipe Recommendation System
+# Group 26 : Smart Recipe Recommendation System
 
 ## Developers
 
