@@ -1,1 +1,158 @@
-# Group_26
+# Group 26 : Smart Recipe Recommendation System
+
+## Developers
+
+| Name          | Role                 | Github   | Email                      |
+| ------------- | -------------------- | -------- | -------------------------- |
+| Allen Clark | Full Stack Developer | 1llen  | allenwangclark@gmail.com |
+| Kanwar Preet Kaur | Full Stack Developer | kanwar1413 | kanwarpreetkaur1413@gmail.com                   |
+| Aldrin Fernandez | Full Stack Developer | aldrin312 | aldrin_fernandez312@yahoo.com               |
+
+## Project Description
+
+This project develops a recipe recommendation system that combines computer vision, natural language processing, and generative AI to help users discover and create new recipes. The system allows users to identify ingredients through image recognition and receive both existing and AI-generated recipes based on their available ingredients. The project consists of three main components detailed below:
+
+### Smart Ingredient Recognition
+
+The system utilizes computer vision technology to identify ingredients through image uploads. Users can simply take a photo of their groceries or pantry items, and the system will automatically detect and catalog the ingredients. This feature streamlines the process of identifying available ingredients for recipe creation.
+
+### Natural Language Processing
+
+Allow the user to make any requests for dietary changes, preferences, or restrictions. The system then generates a recipe based on the user's inputs and retains that information for all future recipe recommendations.
+
+### AI-Powered Recipe Engine
+
+The system leverages generative AI to create unique recipes based on available ingredients and user preferences. Going beyond traditional recommendation systems, this engine can generate entirely new recipes, complete with instructions, cooking times, and nutritional information. The engine takes into account dietary restrictions, cooking skill level, and preparation time to create recipes that are both innovative and practical. Users can also receive recommendations from existing recipes in the database, providing a blend of tried-and-tested and AI-generated culinary options.
+
+## Tech Stack
+
+### Backend
+
+- **Primary Framework**: Python FastAPI for high-performance API endpoints
+- **Computer Vision Processing**:
+  - OpenCV for image preprocessing and ingredient detection
+  - TensorFlow/YOLO for object detection and classification
+  - Custom ML models for quantity estimation
+- **Recipe Engine**:
+  - OpenAI API for recipe generation
+  - scikit-learn for recommendation algorithms
+  - pandas for data manipulation
+  - NumPy for numerical computations
+
+### Frontend
+
+- **Framework**: React with Next.js for server-side rendering
+- **UI Components**:
+  - Material-UI (MUI) for core components
+  - Tailwind CSS for custom styling
+  - React Query for server state management
+- **Image Processing**:
+  - React Dropzone for image uploads
+  - Canvas API for image preview and manipulation
+- **Data Visualization**:
+  - Chart.js for nutrition information visualization
+
+### Database
+
+- **Primary Database**: SQLite for structured data storage
+- **Image Storage**: Amazon S3 for ingredient images
+
+### Development Tools
+
+- **IDE**: Visual Studio Code with extensions:
+  - Python extension
+  - ESLint
+  - Prettier
+  - Docker
+- **API Testing**:
+  - Postman for API endpoint testing
+- **Version Control**:
+  - Git for source control
+  - GitHub for repository hosting
+  - GitHub Actions for CI/CD
+- **Containerization**:
+  - Docker for containerized development
+
+## Infrastructure
+
+- **Cloud Provider**: AWS (Amazon Web Services)
+  - EC2 for application hosting
+  - S3 for file storage
+  - SQLite database hosted on AWS
+- **Container Orchestration**: Kubernetes for production deployment
+- **CI/CD**: GitHub Actions for automated testing and deployment
+
+## Implementation Phases
+
+### Phase 1: Core Infrastructure and Basic Recipe Management
+
+- Set up development environment and project structure
+- Implement basic database schema for recipes and ingredients
+- Create basic REST API endpoints for recipe CRUD operations
+- Develop initial frontend with basic UI components
+- Implement user interface for manual recipe input and viewing
+- Set up AWS infrastructure and deployment pipeline
+
+**Deliverables:**
+
+- Working development environment
+- Basic database for recipes and ingredients
+- REST API endpoints for recipe management
+- Simple web interface for viewing recipes
+- CI/CD pipeline
+
+### Phase 2: Computer Vision and Ingredient Recognition
+
+- Implement image upload functionality
+- Develop image preprocessing pipeline
+- Train/implement ingredient recognition model
+- Create API endpoints for image processing
+- Develop UI for ingredient display and management
+
+#### Deliverables
+
+- Working image upload system
+- Ingredient recognition functionality
+- Updated UI with image processing features
+
+### Phase 3: Natural Language Processing and User Preferences
+
+- Implement user preference data model
+- Create NLP pipeline for processing user preferences
+- Develop preference management API endpoints
+- Create UI for inputting and managing preferences (user profile)
+- Implement preference-based filtering system
+
+**Deliverables:**
+
+- User preference system
+- Natural language processing for dietary requirements
+- Updated UI with preference management
+- Basic filtering functionality
+
+### Phase 4: AI Recipe Generation and Advanced Features
+
+- Integrate OpenAI API for recipe generation
+- Implement recipe generation logic
+- Create recipe modification system
+
+**Deliverables:**
+
+- AI recipe generation system
+- Recipe modification functionality
+
+### Phase 5: Testing, Optimization, and Polish
+
+- Comprehensive system testing
+- Performance optimization
+- UI/UX improvements
+- Bug fixes and refinements
+- Documentation completion
+
+**Deliverables:**
+
+- Fully tested system
+- Optimized performance
+- Polished user interface
+- Complete documentation
+- Production-ready deployment
