@@ -6,7 +6,7 @@
 | ------------- | -------------------- | -------- | -------------------------- |
 | Allen Clark | Full Stack Developer | 1llen  | allenwangclark@gmail.com |
 | Kanwar Preet Kaur | Full Stack Developer | kanwar1413 | kanwarpreetkaur1413@gmail.com                   |
-| [Your Name]   | Full Stack Developer | [github] | [email]                    |
+| Aldrin Fernandez | Full Stack Developer | aldrin312 | aldrin_fernandez312@yahoo.com               |
 
 ## Project Description
 
