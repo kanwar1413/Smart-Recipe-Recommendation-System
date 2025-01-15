@@ -5,8 +5,9 @@
 | Name          | Role                 | Github   | Email                      |
 | ------------- | -------------------- | -------- | -------------------------- |
 | Allen Clark | Full Stack Developer | 1llen  | allenwangclark@gmail.com |
-| Kanwar Preet Kaur | Full Stack Developer | kanwar1413 | kanwarpreetkaur1413@gmail.com                   |
-| Aldrin Fernandez | Full Stack Developer | aldrin312 | aldrin_fernandez312@yahoo.com               |
+| Kanwar Preet Kaur | Full Stack Developer | kanwar1413 | kanwarpreetkaur1413@gmail.com |
+| Aldrin Fernandez | Full Stack Developer | aldrin312 | aldrin_fernandez312@yahoo.com |
+| Daniil Sen | Full Stack Developer | Daniil-Sen  | daniil.sen@gmail.com |
 
 ## Project Description
 
