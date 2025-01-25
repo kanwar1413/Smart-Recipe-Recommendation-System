@@ -56,7 +56,7 @@ The system leverages generative AI to create unique recipes based on available i
 ### Database
 
 - **Primary Database**: SQLite for structured data storage
-- **Image Storage**: Amazon S3 for ingredient images
+- **Image Storage**: Azure Blob for ingredient images
 
 ### Development Tools
 
@@ -76,11 +76,12 @@ The system leverages generative AI to create unique recipes based on available i
 
 ## Infrastructure
 
-- **Cloud Provider**: AWS (Amazon Web Services)
-  - EC2 for application hosting
-  - S3 for file storage
-  - SQLite database hosted on AWS
-- **Container Orchestration**: Kubernetes for production deployment
+- **Cloud Provider**: Microsoft Azure
+  - App service used to host front-end, back-end, and microservice apps.
+  - Key Vault used to securely store and retrive secrets and keys.
+  - SQL Database for relational database hosting.
+  - Blob Storage for file storage. 
+  - Other services that will handle networking, security, resource management, etc.
 - **CI/CD**: GitHub Actions for automated testing and deployment
 
 ## Implementation Phases
@@ -92,7 +93,7 @@ The system leverages generative AI to create unique recipes based on available i
 - Create basic REST API endpoints for recipe CRUD operations
 - Develop initial frontend with basic UI components
 - Implement user interface for manual recipe input and viewing
-- Set up AWS infrastructure and deployment pipeline
+- Set up Azure public cloud infrastructure and deployment pipeline
 
 **Deliverables:**
 
