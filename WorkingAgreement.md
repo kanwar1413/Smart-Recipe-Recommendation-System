@@ -15,6 +15,18 @@ Welcome to the team! This working agreement outlines our shared expectations and
 - **Primary Tool**: Use Discord for communication and meetings.
 - **Response Time**: Aim to respond within 24 hours.
 - **Meetings**: Hold scheduled weekly meetings to discuss project status and agendas.
+- **Urgent Items**:
+  - Mark urgent messages with "URGENT:" in the subject/prefix.
+  - Only use urgent marking for true time-sensitive issues requiring immediate attention.
+- **Asynchronous Communication**:
+  - Use threads for complex discussions to maintain context.
+  - Update task statusesin GitHub Issues regularly.
+  - Use async updates (written summaries) when possible instead of additional meetings.
+- **Meeting Protocol**:
+  - Notify team of absence at least 24 hours in advance when possible.
+  - Share agenda items before meetings.
+  - If unable to attend, review meeting notes and follow up on action items.
+  - Designate a note-taker for each meeting to take minutes.
 
 ## 3. Collaboration
 
