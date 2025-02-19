@@ -94,7 +94,7 @@ The deployed front-end can be found [here](https://g26-capstone-front-end-dcdfab
 
 ### Authentication repository
 
-- [GitHub Repository](LINK_TO_AUTHENTICATION_REPOSITORY)
+- [GitHub Repository](https://github.com/kanwar1413/g26-capstone-auth)
 
 The deployed authentication endpoint can be found [here](https://g26-capstone-auth-g6aegkcrdxceduck.canadacentral-01.azurewebsites.net/), with the "/" endpoint resulting in a health check.
 
