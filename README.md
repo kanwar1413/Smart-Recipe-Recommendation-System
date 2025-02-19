@@ -90,11 +90,11 @@ The system leverages generative AI to create unique recipes based on available i
 
 - [GitHub Repository](https://github.com/1llen/g26_capstone-front-end.git)
 
-The deployed front-end can be found [here](LINK_TO_DEPLOYED_FRONTEND).
+The deployed front-end can be found [here](https://g26-capstone-front-end-dcdfabdfhkakegcq.canadacentral-01.azurewebsites.net/).
 
 ### Authentication repository
 
-- [GitHub Repository](https://g26-capstone-front-end-dcdfabdfhkakegcq.canadacentral-01.azurewebsites.net/)
+- [GitHub Repository](LINK_TO_AUTHENTICATION_REPOSITORY)
 
 The deployed authentication endpoint can be found [here](https://g26-capstone-auth-g6aegkcrdxceduck.canadacentral-01.azurewebsites.net/), with the "/" endpoint resulting in a health check.
 
