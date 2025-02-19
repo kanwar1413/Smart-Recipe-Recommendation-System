@@ -1,0 +1,3 @@
+[submodule "external/front-end"]
+	path = external/front-end
+	url = https://github.com/1llen/g26_capstone-front-end.git
