@@ -2,12 +2,12 @@
 
 ## Developers
 
-| Name          | Role                 | Github   | Email                      |
-| ------------- | -------------------- | -------- | -------------------------- |
-| Allen Clark | Full Stack Developer | 1llen  | allenwangclark@gmail.com |
+| Name              | Role                 | Github     | Email                         |
+| ----------------- | -------------------- | ---------- | ----------------------------- |
+| Allen Clark       | Full Stack Developer | 1llen      | allenwangclark@gmail.com      |
 | Kanwar Preet Kaur | Full Stack Developer | kanwar1413 | kanwarpreetkaur1413@gmail.com |
-| Aldrin Fernandez | Full Stack Developer | aldrin312 | aldrin_fernandez312@yahoo.com |
-| Daniil Sen | Full Stack Developer | Daniil-Sen  | daniil.sen@gmail.com |
+| Aldrin Fernandez  | Full Stack Developer | aldrin312  | aldrin_fernandez312@yahoo.com |
+| Daniil Sen        | Full Stack Developer | Daniil-Sen | daniil.sen@gmail.com          |
 
 ## Project Description
 
@@ -80,9 +80,29 @@ The system leverages generative AI to create unique recipes based on available i
   - App service used to host front-end, back-end, and microservice apps.
   - Key Vault used to securely store and retrive secrets and keys.
   - SQL Database for relational database hosting.
-  - Blob Storage for file storage. 
+  - Blob Storage for file storage.
   - Other services that will handle networking, security, resource management, etc.
 - **CI/CD**: GitHub Actions for automated testing and deployment
+
+## External Repositories
+
+### Frontend repository
+
+- [GitHub Repository](https://github.com/1llen/g26_capstone-front-end.git)
+
+The deployed front-end can be found [here](https://g26-capstone-front-end-dcdfabdfhkakegcq.canadacentral-01.azurewebsites.net/).
+
+### Authentication repository
+
+- [GitHub Repository](https://github.com/kanwar1413/g26-capstone-auth)
+
+The deployed authentication endpoint can be found [here](https://g26-capstone-auth-g6aegkcrdxceduck.canadacentral-01.azurewebsites.net/), with the "/" endpoint resulting in a health check.
+
+### Backend AI repository
+
+- [GitHub Repository](https://github.com/aldrin312/g26_capstone-back-end)
+
+The deployed back-end endpoint can be found [here](https://g26-capstone-back-end-dtb6a5fhfxbje7ew.canadacentral-01.azurewebsites.net/), with the "/" endpoint resulting in a health check.
 
 ## Implementation Phases
 
