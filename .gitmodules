@@ -1,3 +1,9 @@
 [submodule "external/front-end"]
 	path = external/front-end
 	url = https://github.com/1llen/g26_capstone-front-end.git
+[submodule "external/back-end"]
+	path = external/back-end
+	url = https://github.com/aldrin312/g26_capstone-back-end
+[submodule "external/authentication"]
+	path = external/authentication
+	url = https://github.com/kanwar1413/g26-capstone-auth
